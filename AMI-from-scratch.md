@@ -1,0 +1,1 @@
+here is where we document building AMIs from scratch perhaps starting with https://github.com/Trozz/packer-aws-centos-8
