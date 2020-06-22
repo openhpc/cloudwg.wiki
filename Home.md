@@ -1,5 +1,7 @@
 Welcome to the cloudwg wiki!
 
+For any ticket that says "documentation", just find the appropriate wiki page below (or create one) and start populating it. The tutorial website is built on top of Hugo and uses Markdown sources. Right now it lives on csim's github pages. Once it is migrated here, csim will take the markdown documentation sources from this wiki and migrate it into the tutorial content.
+
 [[Getting Started]] -- setting up EC2 or cloud9 IDE
 
 [[AMI building]] -- building AMIs with packer
