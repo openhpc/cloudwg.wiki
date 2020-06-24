@@ -10,12 +10,12 @@ A quick refrence on kramdown markdown is available here: https://kramdown.gettal
 
 Prior to pushing changes to the `gh-pages` branch, you can edit and view changes by running a local Jekyll server.  There are a variety of ways to do this, but one way is to use a container-based install of Jekyll. Assuming you have Docker installed locally, you can pull a pre-built container from Karl's dockerhub account for this purpose and fire up locally. Note that you may need `sudo`  for docker commands depending on your local OS. Also, adjust the `-v` option to correctly match whatever local file system you wish to mount. The assumption here is that you have cloned the repo locally on your system and will access the repo inside the container via the file system mount from the host. This also assumes that your local clone currently has the `gh-pages` branch checked out.
 
-#### pull down container and execute. This will throw you into a bash shell of the container.
+1.  pull down container and execute. This will throw you into a bash shell of the container.
 ```
 $ docker run -it -v /Users/karl:/root koomietx/jekyll:v1.0
 ```
 
-#### launch jekyll server - 
+2. launch jekyll server 
 ```
 root@412e82f93c8c $ cd repos/cloudwg     # <-- adjust accordingly for your local path
 root@412e82f93c8c $ jekyll serve --watch --config _config-devel.yml 
