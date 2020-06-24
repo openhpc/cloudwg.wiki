@@ -9,3 +9,5 @@ For any ticket that says "documentation", just find the appropriate wiki page be
 [[Getting AWS Credits]] -- getting credits via AWS directly and NSF
 
 [[Resources]] -- previous tutorials and links to other things relevant 
+
+[[Docs]] -- info on how to build Jekyll docs locally for tutorial dev work
