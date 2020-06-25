@@ -12,16 +12,16 @@ Prior to pushing changes to the `gh-pages` branch, you can edit and view changes
 
 1.  pull down container and execute. This will throw you into a bash shell of the container.
 ```
-$ docker run -it -v /Users/karl:/root koomietx/jekyll:v1.0
+$ docker run -p 4000:4000 -it -v /Users/karl:/root koomietx/jekyll:v1.0
 ```
 
 2. launch jekyll server 
 ```
 root@412e82f93c8c $ cd repos/cloudwg     # <-- adjust accordingly for your local path
-root@412e82f93c8c $ jekyll serve --watch --config _config-devel.yml 
+root@412e82f93c8c $ jekyll serve --watch --config _config-devel.yml --host 0.0.0.0
 ```
 
-If all goes smoothly with the above, you should see a message like the following indicating that a local server is running on port 4000:
+If all goes smoothly above, you should see a message like the following indicating that a local server is running on port 4000:
 
 ```
 Configuration file: /root/repos/cloudwg/_config-devel.yml
@@ -29,13 +29,13 @@ Configuration file: /root/repos/cloudwg/_config-devel.yml
        Destination: /root/repos/cloudwg/_site
  Incremental build: disabled. Enable with --incremental
       Generating... 
-                    done in 1.254 seconds.
+                    done in 1.962 seconds.
  Auto-regeneration: enabled for '/root/repos/cloudwg'
-    Server address: http://127.0.0.1:4000
+    Server address: http://0.0.0.0:4000
   Server running... press ctrl-c to stop.
 ```
 
-At this point, you can point your browser to http://127.0.0.1:4000 and should see the site.  You can now make changes to markdown files and they should immediately be visible via a browser reload.
+At this point, you can point your browser to http://localhost:4000 and should see the site.  You can now make changes to markdown files and they should immediately be visible via a browser reload.
 
 Additional comments:
 
