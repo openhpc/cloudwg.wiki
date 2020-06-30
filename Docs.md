@@ -18,7 +18,7 @@ $ docker run -p 4000:4000 -it -v /Users/karl:/root koomietx/jekyll:v1.0
 2. launch jekyll server 
 ```
 root@412e82f93c8c $ cd repos/cloudwg     # <-- adjust accordingly for your local path
-root@412e82f93c8c $ jekyll serve --watch --config _config-devel.yml --host 0.0.0.0
+root@412e82f93c8c $ jekyll serve --force-polling --config _config-devel.yml --host 0.0.0.0
 ```
 
 If all goes smoothly above, you should see a message like the following indicating that a local server is running on port 4000:
