@@ -12,7 +12,7 @@ Prior to pushing changes to the `gh-pages` branch, you can edit and view changes
 
 1.  pull down container and execute. This will throw you into a bash shell of the container.
 ```
-$ docker run -p 4000:4000 -it -v /Users/karl:/root koomietx/jekyll:v1.0
+$ docker run -p 4000:4000 -it -v /Users/karl:/root koomietx/jekyll:v1.1
 ```
 
 2. launch jekyll server 
