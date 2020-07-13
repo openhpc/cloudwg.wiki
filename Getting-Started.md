@@ -8,13 +8,14 @@ The content of this tutorial assumes you are familiar with the following:
 You must have access to an AWS account to follow this tutorial.
 
 ### Using a temporary account
+As part of the event, we plan to make a small number of "burner" AWS accounts available for attendees to experiment with. These accounts do not require any billing setup, and can be accessed by entering the provided access key [here](https://dashboard.eventengine.run/login). Temporary accounts will be automatically deleted after the event is concluded. Reach out to the organisers via Slack if you wish to be provided with a temporary account.
 
 ### Using a standard account
 Access should be via an IAM user login; using the root account credentials is not recommended. If you are working in a temporary or sandbox account, the "AdministratorAccess" IAM role will allow you to perform all of the required changes; this role will need to be applied to your user account, or can be attached to an EC2 instance. If you wish to use the AWS CLI with authentication as an IAM user, you will need to provide your API keys when configuring the CLI. If instead you wish to use a role attached to an EC2 instance, you will automatically have the required permissions once logged in to that instance, without the need for API keys.
 
 If you are working within an organisationally-managed AWS account and do not have permissions to modify IAM users/roles, contact your account admin. They will be able to assist by either provisioning a role to your user account with appropriate (though likely more limited) permissions, or providing access to an EC2 instance which has the required role. Provisioning a static HPC cluster requires the ability to create EC2 instances and networking components, while deploying a dynamically scaling cluster additionally requires the creation of custom IAM policies and roles, which in turn allow instances to be created and terminated automatically.
 
-All steps documented here can be completed without exceeding default AWS account quotas. Wherever possible, we suggest using t2.micro or t3.micro instances for testing; while these instances are not appropriate for real HPC workloads, they are low-cost and for new accounts can be used for a limited number of instance-hours per month for under the [free tier](https://aws.amazon.com/free/free-tier-faqs/).
+All steps documented here can be completed without exceeding default AWS account quotas. Wherever possible, we suggest using t2.micro or t3.micro instances for testing; while these instances are not appropriate for real HPC workloads, they are low-cost and for new accounts can be used for a limited number of instance-hours per month for under the [free tier](https://aws.amazon.com/free/free-tier-faqs/). **Keep in mind that you are responsible for ensuring the resources created within your account are properly deleted after use in order to avoid unexpected charges.**
 
 ## Using an EC2 instance as a bastion/entry-point
 
