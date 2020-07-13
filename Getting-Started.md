@@ -28,7 +28,7 @@ For users wishing to interact with AWS using the CLI from their local device, AP
 If you choose to use an instance profile rather than user-owned API keys, you will need to create a profile based on the desired IAM role - the process for completing these steps is described [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html).
 
 Key points to be aware of:
-- The default username on an EC2 instance depends on the AMI - for marketplace images, the most common choices are likely to be `ec2-user` (for Amazon Linux and Amazon Linux 2) or `centos` for base CentOS images. Using Alinux or Alinux2 images as the OS for a simple SSH access point is fine, however CentOS should be used for any instances where the OpenHPC software stack is to be installed.
+- The default username on an EC2 instance depends on the AMI - for marketplace images, the most common choices are likely to be `ec2-user` (for Amazon Linux and Amazon Linux 2), `centos` for base CentOS images, or `ubuntu` for Ubuntu images. Using any of these images as the OS for a simple SSH access point is fine, however CentOS/SUSE should be used for any instances where the OpenHPC software stack is to be installed.
 - ...
 
 ## Using the Cloud9 IDE as a bastion/entry-point
