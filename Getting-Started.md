@@ -14,9 +14,11 @@ Access should be via an IAM user login; using the root account credentials is no
 
 If you are working within an organisationally-managed AWS account and do not have permissions to modify IAM users/roles, contact your account admin. They will be able to assist by either provisioning a role to your user account with appropriate (though likely more limited) permissions, or providing access to an EC2 instance which has the required role. Provisioning a static HPC cluster requires the ability to create EC2 instances and networking components, while deploying a dynamically scaling cluster additionally requires the creation of custom IAM policies and roles, which in turn allow instances to be created and terminated automatically.
 
-All steps documented here can be completed without exceeding default AWS account quotas.
+All steps documented here can be completed without exceeding default AWS account quotas. Wherever possible, we suggest using t2.micro or t3.micro instances for testing; while these instances are not appropriate for real HPC workloads, they are low-cost and for new accounts can be used for a limited number of instance-hours per month for under the [free tier](https://aws.amazon.com/free/free-tier-faqs/).
 
 ## Using an EC2 instance as a bastion/entry-point
+
+Using a [bastion host](https://en.wikipedia.org/wiki/Bastion_host) as the entrypoint for any SSH connections into an AWS account is a simple way to reduce security risks. The bastion host instance should be configured to allow inbound connections only on port 22, and if possible only from a fixed IP address or IP range.
 
 The process to create an EC2 instance via the AWS console is described [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html) and the various methods of connecting to the instance are documented [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html).
 
@@ -25,7 +27,7 @@ For users wishing to interact with AWS using the CLI from their local device, AP
 If you choose to use an instance profile rather than user-owned API keys, you will need to create a profile based on the desired IAM role - the process for completing these steps is described [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html).
 
 Key points to be aware of:
-- The default username on an EC2 instance depends on the AMI - for marketplace images, the most common choices are likely to be `ec2-user` (for Amazon Linux and Amazon Linux 2) or `centos` for base CentOS images.
+- The default username on an EC2 instance depends on the AMI - for marketplace images, the most common choices are likely to be `ec2-user` (for Amazon Linux and Amazon Linux 2) or `centos` for base CentOS images. Using Alinux or Alinux2 images as the OS for a simple SSH access point is fine, however CentOS should be used for any instances where the OpenHPC software stack is to be installed.
 - ...
 
 ## Using the Cloud9 IDE as a bastion/entry-point
