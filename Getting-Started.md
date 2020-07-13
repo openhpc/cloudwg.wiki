@@ -33,6 +33,6 @@ Key points to be aware of:
 
 ## Using the Cloud9 IDE as a bastion/entry-point
 
-[Description of what C9 is, what its advantages are for this use-case]
+[AWS Cloud9](https://aws.amazon.com/cloud9/) is a browser-based IDE and terminal which can be launched and accessed directly from the AWS console. Using Cloud9 removes the need for configuring SSH access to bastion host from a local device. Additionally, Cloud9 will automatically power down its underlying EC2 instance after a (configurable) period of idle time.
 
-[Description of creating a C9 instance in the console]
+Guidance on using Cloud9 can be found [here](https://docs.aws.amazon.com/cloud9/latest/user-guide/setting-up.html) - in most cases, "Individual User Setup" will be the right approach. Note that Cloud9 supports only Amazon Linux and Ubuntu operating systems; either of these is OK for the purposes of providing a reliable CLI and access point to the account.
