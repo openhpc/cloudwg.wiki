@@ -1,5 +1,5 @@
 ## Official sources of credits
-[?]
+Contact your organization to determine what programs exist to allow you to access centrally-managed or funded AWS accounts.
 
 ## Unofficial sources of credits
 For individuals wishing to cover the cost of small-scale tests within their own AWS accounts, the easiest way to obtain free credits is simply to speak with the AWS staff present at an event.
