@@ -36,3 +36,15 @@ Key points to be aware of:
 [AWS Cloud9](https://aws.amazon.com/cloud9/) is a browser-based IDE and terminal which can be launched and accessed directly from the AWS console. Using Cloud9 removes the need for configuring SSH access to bastion host from a local device. Additionally, Cloud9 will automatically power down its underlying EC2 instance after a (configurable) period of idle time.
 
 Guidance on using Cloud9 can be found [here](https://docs.aws.amazon.com/cloud9/latest/user-guide/setting-up.html) - in most cases, "Individual User Setup" will be the right approach. Note that Cloud9 supports only Amazon Linux and Ubuntu operating systems; either of these is OK for the purposes of providing a reliable CLI and access point to the account.
+
+To launch a simple Cloud9 environment in either an EventEngine account or your own account, you can deploy the following CloudFormation template (either from the CloudFormation console, or using the AWS CLI):
+```
+Resources:
+  IDE:
+    Type: AWS::Cloud9::EnvironmentEC2
+    Properties:
+      Description: Cloud9 IDE
+      AutomaticStopTimeMinutes: 30
+      InstanceType: t3.micro
+      Name: "OpenHPC Cloud9"
+```
