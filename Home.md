@@ -3,6 +3,8 @@ Welcome to the cloudwg wiki!
 
 [[Docs]] -- info on how to build Jekyll docs locally for tutorial dev work
 
+[[SC20-TestCluster]] -- info on how the SC20 test cluster was set up
+
 ### Testing EventEngine
 
 * Go to slack and get an EventEngine hash from Chris D.
